@@ -1,0 +1,8 @@
+{
+  "name": "Sudhanshu Shekhar Portfolio",
+  "description": "A high-tech, 3D interactive portfolio for Sudhanshu Shekhar, specializing in Cybersecurity, Cryptography, Java, and DSA.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
